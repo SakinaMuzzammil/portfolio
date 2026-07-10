@@ -2,7 +2,7 @@
 
 A personal portfolio website for Sakina Muzzammil, Software Engineer based in Bengaluru, India — built to showcase her experience, skills, projects, and education in an interactive, modern format.
 
-**Live site:** _add your Vercel URL here after deploying (likely something like https://portfolio-yourusername.vercel.app)_
+**Live site:**  _(https://portfolio-yourusername.vercel.app)_
 
 ## Features
 
