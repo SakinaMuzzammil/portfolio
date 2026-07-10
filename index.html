@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sakina Muzzammil — Software Engineer</title>
+<meta name="description" content="Sakina Muzzammil — Software Engineer integrating technology, design & business.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- custom cursor -->
+<div class="cursor-glow" aria-hidden="true"></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+
+<!-- nav -->
+<nav class="nav">
+  <a href="#top" class="nav-mark">SM</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-links" id="navLinks">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="nav-socials">
+    <a href="https://www.linkedin.com/in/sakinamuzzammil-com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+    </a>
+    <a href="https://github.com/SakinaMuzzammil" target="_blank" rel="noopener" aria-label="GitHub">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.74.5 12.02c0 5.02 3.26 9.28 7.78 10.78.57.1.78-.25.78-.55v-2.15c-3.17.69-3.84-1.36-3.84-1.36-.52-1.32-1.27-1.68-1.27-1.68-1.04-.7.08-.69.08-.69 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.33.96.1-.74.4-1.25.72-1.54-2.53-.29-5.19-1.27-5.19-5.63 0-1.24.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.17a10.9 10.9 0 0 1 5.72 0c2.18-1.48 3.14-1.17 3.14-1.17.62 1.57.23 2.73.11 3.02.73.8 1.17 1.82 1.17 3.06 0 4.37-2.67 5.34-5.21 5.62.41.36.78 1.06.78 2.15v3.19c0 .3.21.66.79.55A10.52 10.52 0 0 0 23.5 12.02C23.5 5.74 18.27.5 12 .5z"/></svg>
+    </a>
+    <a href="https://www.instagram.com/sakinamuzzammil/" target="_blank" rel="noopener" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.38A5.86 5.86 0 0 0 .63 4.14c-.3.76-.5 1.64-.56 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13.66.66 1.34 1.06 2.13 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.31 1.46-.72 2.13-1.38.66-.66 1.06-1.34 1.38-2.13.3-.76.5-1.64.56-2.91.06-1.27.07-1.68.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.86 5.86 0 0 0-1.38-2.13A5.86 5.86 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 12 18.16 6.16 6.16 0 0 0 12 5.84zm0 10.16A4 4 0 1 1 12 8a4 4 0 0 1 0 8zm6.41-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></svg>
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-blobs" aria-hidden="true">
+    <div class="blob blob-a"></div>
+    <div class="blob blob-b"></div>
+  </div>
+
+  <div class="hero-inner">
+    <p class="hero-eyebrow">Bengaluru, Karnataka, India</p>
+    <h1 class="hero-name"><em>Sakina</em> Muzzammil</h1>
+    <p class="hero-role">Software Engineer</p>
+
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+    </div>
+  </div>
+
+  <div class="card-fan" id="cardFan" aria-hidden="true">
+    <div class="fan-card" data-depth="0.35" style="--i:0"><span class="fan-label">Code</span><span class="fan-sub">React · Python · Java</span></div>
+    <div class="fan-card" data-depth="0.45" style="--i:1"><span class="fan-label">Cloud</span><span class="fan-sub">AWS · GCP · Azure</span></div>
+    <div class="fan-card" data-depth="0.55" style="--i:2"><span class="fan-label">AI / ML</span><span class="fan-sub">Data · Vision · NLP</span></div>
+    <div class="fan-card" data-depth="0.65" style="--i:3"><span class="fan-label">Design</span><span class="fan-sub">UI/UX · Systems</span></div>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true"><span></span></div>
+</header>
+
+<main>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="section-grid about-grid">
+    <div class="reveal about-portrait">
+      <div class="portrait-frame">
+        <div class="portrait-glow"></div>
+        <span class="portrait-initials">SM</span>
+      </div>
+    </div>
+    <div class="reveal about-copy">
+      <p class="eyebrow">About</p>
+      <h2 class="section-title">A self-driven builder at the intersection of <em>engineering</em> and <em>design</em>.</h2>
+      <p class="body-text">
+        Aspiring software professional with a strong foundation in technical expertise, creativity, and business problem-solving.
+        Through internships, projects, and certifications, Sakina has explored diverse areas of technology — gaining insight into
+        how different domains operate and how their tools integrate. A self-driven, versatile achiever, she continuously expands
+        her knowledge, experiments, and delivers with clarity, ownership, and accountability.
+      </p>
+      <p class="body-text">
+        Driven by passion and hard work, she focuses on developing practical, user-friendly outcomes — turning complex challenges
+        into clear, actionable results. By leveraging strategic thinking, she contributes to initiatives that foster progress and
+        generate lasting impact through innovation and management across technology, design, and business.
+      </p>
+      <div class="strength-row">
+        <div>
+          <p class="strength-label">Technical strengths</p>
+          <p class="strength-value">Software Development · Cloud Computing · AI · Data Science · Cyber Security · UI/UX</p>
+        </div>
+        <div>
+          <p class="strength-label">Professional strengths</p>
+          <p class="strength-value">Leadership · Communication · Problem Solving · Adaptability · Critical Thinking</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section section-alt" id="skills">
+  <p class="eyebrow reveal">Skills</p>
+  <h2 class="section-title reveal">Tools &amp; strengths she works with</h2>
+
+  <div class="skills-grid">
+    <div class="skill-block reveal">
+      <h3>Top Skills</h3>
+      <div class="chip-row">
+        <span class="chip chip-accent">Computer Graphics</span>
+        <span class="chip chip-accent">Mathematical Modeling</span>
+        <span class="chip chip-accent">Recursion</span>
+      </div>
+    </div>
+    <div class="skill-block reveal">
+      <h3>Technical Strengths</h3>
+      <div class="chip-row">
+        <span class="chip">Software Development</span>
+        <span class="chip">Cloud Computing</span>
+        <span class="chip">Artificial Intelligence</span>
+        <span class="chip">Data Science</span>
+        <span class="chip">Data Analytics</span>
+        <span class="chip">Cyber Security</span>
+        <span class="chip">Machine Learning</span>
+        <span class="chip">UI/UX Design</span>
+      </div>
+    </div>
+    <div class="skill-block reveal">
+      <h3>Professional Strengths</h3>
+      <div class="chip-row">
+        <span class="chip">Effective Communication</span>
+        <span class="chip">Collaboration &amp; Teamwork</span>
+        <span class="chip">Leadership</span>
+        <span class="chip">Problem Solving</span>
+        <span class="chip">Creativity &amp; Innovation</span>
+        <span class="chip">Adaptability</span>
+        <span class="chip">Critical Thinking</span>
+        <span class="chip">Time &amp; Priority Management</span>
+      </div>
+    </div>
+    <div class="skill-block reveal">
+      <h3>Languages</h3>
+      <div class="chip-row">
+        <span class="chip chip-mono">English</span>
+        <span class="chip chip-mono">Hindi</span>
+        <span class="chip chip-mono">Urdu</span>
+        <span class="chip chip-mono">Arabic</span>
+        <span class="chip chip-mono">Kannada</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="cert-row reveal">
+    <p class="strength-label">Certifications</p>
+    <div class="cert-list">
+      <span class="cert">Get Started with Databricks for Generative AI</span>
+      <span class="cert">Infosys Duelist Badge (Technical Track)</span>
+      <span class="cert">AI/ML &amp; Data Science — Final Year Project</span>
+      <span class="cert">GitHub Copilot Fundamentals with Microsoft</span>
+      <span class="cert">Google Cloud Innovator Badge</span>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section" id="experience">
+  <p class="eyebrow reveal">Experience</p>
+  <h2 class="section-title reveal">A trail of roles, stitched together</h2>
+
+  <div class="timeline">
+    <div class="timeline-line" aria-hidden="true"></div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">May 2026 — Present</div>
+      <div class="timeline-card">
+        <h3>Software Engineer Trainee</h3>
+        <p class="timeline-company">Sprinto · Bengaluru</p>
+        <p class="timeline-duration">3 months</p>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">Feb 2026 — Mar 2026</div>
+      <div class="timeline-card">
+        <h3>Cyber Security Intern</h3>
+        <p class="timeline-company">TBH · Bengaluru, Karnataka</p>
+        <p class="timeline-duration">2 months</p>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">Oct 2025 — Jan 2026</div>
+      <div class="timeline-card">
+        <h3>Cloud Computing Intern</h3>
+        <p class="timeline-company">CloudThat · Bengaluru</p>
+        <p class="timeline-duration">4 months</p>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">Jun 2025 — Sep 2025</div>
+      <div class="timeline-card">
+        <h3>Data Analyst Intern</h3>
+        <p class="timeline-company">Rubixe — AI Solutions Company · Bengaluru</p>
+        <p class="timeline-duration">4 months</p>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">Feb 2025 — May 2025</div>
+      <div class="timeline-card">
+        <h3>AI/ML &amp; Data Science Intern</h3>
+        <p class="timeline-company">Igeeks Technologies · Bengaluru</p>
+        <p class="timeline-duration">4 months</p>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">Sep 2024 — Dec 2024</div>
+      <div class="timeline-card">
+        <h3>Full Stack Developer Intern</h3>
+        <p class="timeline-company">STPI — Software Technology Parks of India · Bengaluru</p>
+        <p class="timeline-duration">4 months</p>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">Oct 2023 — Nov 2023</div>
+      <div class="timeline-card">
+        <h3>Machine Learning Intern</h3>
+        <p class="timeline-company">DevMinds · Bengaluru</p>
+        <p class="timeline-duration">2 months</p>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">Oct 2022</div>
+      <div class="timeline-card">
+        <h3>Rapid Prototyping Intern</h3>
+        <p class="timeline-company">Comedkares · Bengaluru</p>
+        <p class="timeline-duration">1 month</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section section-alt" id="education">
+  <p class="eyebrow reveal">Education</p>
+  <h2 class="section-title reveal">Where the foundation was cut &amp; sewn</h2>
+
+  <div class="edu-grid">
+    <div class="edu-card reveal">
+      <p class="edu-years">2021 — 2025</p>
+      <h3>Bachelor of Engineering, Computer Science</h3>
+      <p class="edu-school">Visvesvaraya Technological University</p>
+    </div>
+    <div class="edu-card reveal edu-card-accent">
+      <p class="edu-years">2019 — 2021</p>
+      <h3>Adv. Dip. Fashion Designing &amp; Business Management</h3>
+      <p class="edu-school">JD Institute of Fashion Technology</p>
+    </div>
+    <div class="edu-card reveal">
+      <p class="edu-years">2017 — 2019</p>
+      <h3>PUC — PCMB</h3>
+      <p class="edu-school">Jyoti Nivas College Autonomous, Bangalore</p>
+    </div>
+    <div class="edu-card reveal">
+      <p class="edu-years">2013 — 2016</p>
+      <h3>CBSE — High School</h3>
+      <p class="edu-school">International Indian School, Riyadh</p>
+    </div>
+    <div class="edu-card reveal">
+      <p class="edu-years">— </p>
+      <h3>CBSE — Secondary School</h3>
+      <p class="edu-school">New Indian Model School, Dubai</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <p class="eyebrow reveal">Projects</p>
+  <h2 class="section-title reveal">Selected work, straight from GitHub</h2>
+
+  <div class="project-grid" id="projectGrid"></div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+  <p class="eyebrow reveal">Get in touch</p>
+  <h2 class="section-title reveal">Let's build something worth wearing.</h2>
+
+  <div class="contact-grid reveal">
+    <a class="contact-line" href="mailto:sakinamuzzammil@gmail.com">
+      <span class="contact-label">Email</span>
+      <span class="contact-value">sakinamuzzammil@gmail.com</span>
+    </a>
+    <a class="contact-line" href="tel:+918310385849">
+      <span class="contact-label">Phone</span>
+      <span class="contact-value">+91 831 038 5849</span>
+    </a>
+    <div class="contact-line">
+      <span class="contact-label">Location</span>
+      <span class="contact-value">Bengaluru, Karnataka, India</span>
+    </div>
+  </div>
+
+  <div class="contact-socials reveal">
+    <a href="https://www.linkedin.com/in/sakinamuzzammil-com/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="https://github.com/SakinaMuzzammil" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="https://www.instagram.com/sakinamuzzammil/" target="_blank" rel="noopener">Instagram ↗</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>&copy; 2026 Sakina Muzzammil. Built with intention.</p>
+</footer>
+
+<!-- PROJECT MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <div class="modal-thumb" id="modalThumb"></div>
+    <div class="modal-body">
+      <p class="modal-tag" id="modalTech"></p>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <a id="modalLink" href="#" target="_blank" rel="noopener" class="btn btn-primary">View on GitHub ↗</a>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
